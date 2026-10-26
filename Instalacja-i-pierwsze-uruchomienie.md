@@ -11,7 +11,7 @@ Wejdź na <https://client.slash3rss.dev> i kliknij **Pobierz**. Strona sama da C
 | macOS – Intel | `.dmg` |
 | Linux | `.AppImage` |
 
-SlashClient działa tylko na komputerze. Na telefonie go nie zainstalujesz.
+Launcher i grę zainstalujesz tylko na komputerze. Na telefonie masz za to **aplikację SlashClient** ze znajomymi i czatem – zobacz [Aplikacja na telefon](Znajomi-i-czat#aplikacja-na-telefon).
 
 ## Windows
 
@@ -43,25 +43,43 @@ Wystarczy zrobić to raz. Jeśli to nie pomaga, wejdź w **Ustawienia systemowe 
 
 ## Pierwsze uruchomienie
 
+Przy pierwszym uruchomieniu launcher otwiera **kreator** z kilkoma krokami: język, konto, import z innych launcherów, pierwszy profil i wygoda. Każdy krok możesz pominąć, a kreator uruchomisz ponownie w **Ustawieniach** (**Uruchom kreator ponownie**).
+
+Bez kreatora zrobisz to samo ręcznie:
+
 1. **Dodaj konto** w zakładce **Konta**:
-   - **Konto Microsoft** – oficjalne logowanie, pozwala grać na serwerach premium. Kliknij **Zaloguj przez Microsoft**, otwórz stronę i wpisz kod (kod jest już w schowku). Hasło wpisujesz na stronie Microsoftu – launcher go nie widzi.
+   - **Konto Microsoft** – oficjalne logowanie, pozwala grać na serwerach premium. Kliknij **Zaloguj przez Microsoft**, otwórz stronę i wpisz kod. Kod jest już skopiowany do schowka – launcher pokazuje to w wyraźnej ramce z trzema krokami. Hasło wpisujesz na stronie Microsoftu – launcher go nie widzi.
    - **Konto offline** – sam nick. Działa w trybie jednego gracza i na serwerach offline.
-2. **Wybierz albo stwórz profil** w zakładce **Profile** (zobacz [Launcher](Launcher#profile)).
+2. **Wybierz albo stwórz profil** w zakładce **Profile** (zobacz [Launcher](Launcher#profile)). Masz już gry w innym launcherze? Zaimportuj je – zobacz [Import z innych launcherów](Launcher#import-z-innych-launcherów).
 3. Na ekranie **Graj** wybierz profil i konto, kliknij **GRAJ**. Launcher sam pobierze grę i właściwą wersję Javy.
 
 Po dodaniu konta Microsoft od razu masz też konto SlashClient – do znajomych i kosmetyków nie trzeba osobnego logowania. Więcej w [Znajomi i czat](Znajomi-i-czat).
 
 ## Aktualizacje launchera
 
-Launcher sam sprawdza, czy jest nowa wersja.
+Launcher sam sprawdza, czy jest nowa wersja, i pobiera ją w tle.
 
-- **Windows i Linux:** nowa wersja pobiera się w tle i instaluje przy ponownym uruchomieniu.
-- **macOS:** nowa wersja też pobiera się w tle. Gdy jest gotowa, pojawi się pasek z przyciskiem **Uruchom ponownie**. Pobrany plik jest sprawdzany sumą kontrolną przed instalacją.
-  - Jeśli uruchamiasz SlashClient z obrazu dysku albo z folderu bez prawa zapisu, zamiast tego zobaczysz przycisk **Pobierz**. Przenieś aplikację do folderu Aplikacje, a aktualizacje będą działać same.
+- **Windows:** launcher podmienia swoje pliki i uruchamia się ponownie – bez instalatora (przy domyślnej instalacji; gdy zainstalowałeś go w folderze wymagającym uprawnień administratora, aktualizuje go instalator).
+- **Linux:** nowa wersja instaluje się przy ponownym uruchomieniu.
+- **macOS:** gdy nowa wersja jest gotowa, pojawi się pasek z przyciskiem **Uruchom ponownie**. Pobrany plik jest sprawdzany sumą kontrolną przed instalacją.
+  - Jeśli uruchamiasz SlashClient z obrazu dysku albo z folderu bez prawa zapisu, launcher powie, czemu nie może się zaktualizować, i da przycisk **Przenieś do Aplikacji** (albo **Pobierz**).
+- Gdy pobieranie stoi przez minutę, przerywa się i pojawia się **Spróbuj ponownie**.
 
-Stan aktualizacji i przycisk **Sprawdź aktualizacje** znajdziesz w **Ustawieniach**. Tam też widać numer wersji launchera.
+**Włączona gra nie zamyka się razem z launcherem** – także przy aktualizacji. **Zainstaluj aktualizację** przy włączonej grze czeka, aż ją zamkniesz.
+
+Stan aktualizacji, przełącznik **Automatyczne aktualizacje** i przycisk **Sprawdź aktualizacje** znajdziesz w **Ustawieniach**. Tam też widać numer wersji launchera.
 
 Mod SlashClient aktualizuje się razem z launcherem – nic nie musisz robić.
+
+### Co nowego i historia zmian
+
+- Po aktualizacji launcher pokazuje okno **Co nowego w SlashClient X** (wyłączysz je w Ustawieniach: **Pokazuj „Co nowego” po aktualizacjach**).
+- Na ekranie **Graj** zakładka **Nowości w launcherze** pokazuje wydania SlashClient z opisem zmian. Kropka oznacza wydanie, którego jeszcze nie widziałeś, a przy nowszej wersji jest przycisk **Aktualizuj**.
+- **Historia zmian** jest w Ustawieniach i na stronie: <https://client.slash3rss.dev/zmiany>.
+
+### Powrót do poprzedniej wersji
+
+Gdy aktualizacja coś zepsuje, w **Ustawieniach** kliknij **Wróć do poprzedniej wersji** i wybierz jedno z ostatnich wydań. Launcher wcześniej zapisuje kopię profili i ustawień, ostrzega przy wersjach ze znanym problemem aktualizacji i wstrzymuje automatyczne aktualizacje do czasu nowszego wydania.
 
 ## Gdzie launcher trzyma pliki
 
@@ -72,5 +90,7 @@ Mod SlashClient aktualizuje się razem z launcherem – nic nie musisz robić.
 | Linux | `~/.slashclient` |
 
 Każdy profil ma własny folder gry (światy, mody, ustawienia) w `instances/`. Gra, biblioteki i Java są wspólne dla wszystkich profili. Ścieżkę folderu danych widać w **Ustawieniach**.
+
+Launcher trzyma kopię listy profili. Jeśli lista kiedyś zniknie, w zakładce **Profile** kliknij **Odzyskaj profile** – zobaczysz znalezione foldery (wersja, loader, mody, światy) i przywrócisz zaznaczone.
 
 Dalej: [Launcher](Launcher) · [Mod SlashClient (HUD)](Mod-SlashClient)

@@ -27,7 +27,7 @@ Każde zgłoszenie ma status: **Otwarte**, **Potwierdzone**, **Naprawione**, **Z
 
 1. Otwórz ekran **Graj** → zakładka **Konsola**.
 2. Jeśli problem był wcześniej, wybierz sesję z **historii** (po dacie i godzinie; sesje z crashem są oznaczone). Launcher pamięta 10 ostatnich sesji każdego profilu.
-3. Kliknij **Udostępnij** i potwierdź.
+3. Kliknij **Udostępnij** i potwierdź w oknie launchera.
 
 Link do logu trafi do schowka – wklej go w zgłoszeniu albo wyślij na Discordzie.
 
@@ -45,5 +45,8 @@ Na stronie logu możesz pokazać **tylko błędy i ostrzeżenia**, skopiować li
 - **Kopiuj log** – kopiuje cały log do schowka.
 - **Pokaż crash report** – otwiera plik crash reportu Minecrafta (jeśli gra go zapisała).
 - Filtry **Wszystko / Ostrzeżenia / Błędy** w konsoli pomagają znaleźć problem.
+- **Brakujące mody** – po crashu z brakującą zależnością launcher daje przycisk **Zainstaluj brakujące**.
+- **Błąd w dodatkach SkyUp.pl** (np. zadania albo SkyCase źle czytają okno serwera) – otwórz to okno w grze i naciśnij **F7**. Mod zapisze zrzut okna do pliku (kliknięcie w wiadomość na czacie otwiera folder). Dołącz ten plik do zgłoszenia.
+- **Problem po aktualizacji launchera** – w **Ustawieniach** możesz **wrócić do poprzedniej wersji**, zanim błąd zostanie naprawiony (zobacz [Powrót do poprzedniej wersji](Instalacja-i-pierwsze-uruchomienie#powrót-do-poprzedniej-wersji)).
 
 Wiele częstych crashy launcher wyjaśnia sam – zobacz też [FAQ i rozwiązywanie problemów](FAQ).
