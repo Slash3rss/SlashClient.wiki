@@ -4,17 +4,22 @@ Oprócz rozmów w cztery oczy SlashClient ma **czaty grupowe**, **klany** i **sp
 
 | | Czat grupowy | Klan | Społeczność |
 |---|---|---|---|
-| Ile osób | kilku znajomych | Twoja ekipa | do 1000 osób |
-| Ile naraz | dowolnie | jeden | kilka, niezależnie od klanu |
+| Ile osób | do 16 | do 50 | do 1000 |
+| W ilu możesz być | do 30 | w jednym | w 10 (założysz 3) |
 | Szyfrowanie od nadawcy do odbiorcy | tak | tak | **nie** (widzą go moderatorzy) |
-| Tag przy nicku | – | tak | `#TAG` społeczności |
+| Tag przy nicku | – | tak | – |
+
+Liczby to ustawienia domyślne – zespół SlashClient może je zmienić.
 
 ## Czaty grupowe
 
-Rozmowa z kilkoma znajomymi naraz, szyfrowana jak wiadomości prywatne. Możesz wysyłać zdjęcia (także **Ctrl+V**), a założyciel może usuwać cudze wiadomości.
+Rozmowa z kilkoma znajomymi naraz, szyfrowana jak wiadomości prywatne. Możesz wysyłać zdjęcia (także **Ctrl+V**), a założyciel może usuwać cudze wiadomości. Nową grupę założysz przyciskiem **+** w sekcji **Grupy**. Nowa osoba widzi wiadomości od chwili dołączenia.
+
+![Czat grupowy](images/launcher-grupa.webp)
 
 ## Klany
 
+- **Zakładanie:** sekcja **Klan** → **Załóż klan** → tag (2–5 liter lub cyfr) i nazwa. Do klanu dołącza się tylko z zaproszenia.
 - **Tag klanu** przy nicku – nad głową, na liście graczy i w launcherze.
 - **Role**, zaproszenia, **czat klanu** (szyfrowany, ze zdjęciami) i lista członków online.
 - **Logo klanu** – założyciel ustawia je w launcherze (obrazek przycinany do kwadratu, z podglądem przed zapisem). Widać je w launcherze i w grze.
@@ -26,8 +31,10 @@ Rozmowa z kilkoma znajomymi naraz, szyfrowana jak wiadomości prywatne. Możesz 
 
 Społeczność to coś jak klan, ale dla dużych grup – np. serwera, ekipy z Discorda albo fanów streamera.
 
+![Społeczność z kanałami](images/launcher-spolecznosc.webp)
+
 - **Publiczne** (w katalogu **Odkrywaj społeczności** – ikona kompasu przy sekcji społeczności w Znajomych; dołączasz od razu albo na prośbę) lub **prywatne** (tylko z zaproszeniem).
-- Logo, opis, tag `#TAG` i strona na client.slash3rss.dev/s/tag.
+- Logo, opis, tag `#TAG` i strona na `slashclient.pl/s/tag`.
 - **Linki zaproszeń** z limitem użyć i czasem ważności, także do prywatnych społeczności (strona `/c/<kod>`).
 - **Znaczek „zweryfikowana”** mają oficjalne społeczności.
 - **Serwer społeczności** – ping, ilu członków teraz gra i przycisk **Dołącz**.

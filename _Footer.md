@@ -1,1 +1,1 @@
-[client.slash3rss.dev](https://client.slash3rss.dev) · [Zgłoś błąd](https://client.slash3rss.dev/zgloszenia) · SlashClient nie jest powiązany z Mojang ani Microsoft.
+[slashclient.pl](https://slashclient.pl) · [Zgłoś błąd](https://slashclient.pl/zgloszenia) · [Discord](https://dc.slashclient.pl) · SlashClient nie jest powiązany z Mojang ani Microsoft.

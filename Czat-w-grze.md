@@ -4,6 +4,8 @@ Kategoria **Czat** w oknie SlashClient (**Prawy Shift**) zmienia czat Minecrafta
 
 Szukasz rozmów ze znajomymi ze SlashClienta? Zobacz [Znajomi i czat](Znajomi-i-czat).
 
+![Czat z zakładkami](images/hud-czat.webp)
+
 ## Zakładki czatu
 
 **Zakładki czatu** to osobne karty nad czatem dla wybranych wiadomości. Pierwsza karta, **Wszystko**, pokazuje cały czat.
@@ -13,7 +15,7 @@ Każda zakładka ma ustawienia:
 - **Nazwa**.
 - **Co wyłapywać** – słowa po przecinku (`{nick}` to Twój nick) albo wyrażenie regularne (przełącznik **Tekst** / **Regex**).
 - **Bez** – linie z tym tekstem do zakładki nie trafiają. Puste pierwsze pole i coś w „Bez” to „wszystko oprócz”.
-- **Dźwięk oznaczenia** – własny dźwięk dla tej zakładki (Dzwonek, Pling, Kurant, Harfa, Kula doświadczenia, Ametyst, Klik albo bez dźwięku).
+- **Dźwięk oznaczenia** – dźwięk z listy, własny plik (**Wybierz plik…**) albo bez dźwięku. Głośność ustawisz suwakiem (zobacz [Dźwięki](Mod-SlashClient#dźwięki)).
 - **Pole do pisania** i **Prefiks odpowiedzi** – dla wyciągniętych okienek (zobacz niżej).
 
 Kolejność zakładek zmienisz strzałkami. **Kopiuj zakładki** daje kod, który ktoś inny wklei u siebie przyciskiem **Wklej zakładki**.
@@ -48,10 +50,12 @@ Klikalne wiadomości (linki, komendy) działają dalej.
 
 ## Inne ustawienia czatu
 
+- **Dłuższa historia** – do 16 000 linii (domyślnie 1000 zamiast 100).
+- **Zachowaj czat po wyjściu z serwera** – wiadomości nie znikają po rozłączeniu (domyślnie włączone).
 - **Łączenie powtórzeń** – takie same wiadomości łączą się w jedną z licznikiem ×3.
 - **Wyszukiwarka czatu**.
 - **Oznaczenia (dźwięk i @)** – dźwięk i czerwona plakietka „@”, gdy ktoś napisze Twój nick.
-- **Godzina w czacie** przy każdej wiadomości.
+- **Godzina w czacie** przy każdej wiadomości, także przy tych, które już są w historii.
 - **Klikalne koordynaty w czacie** – kliknięcie zapisuje je jako waypoint (zobacz [Mapy i waypointy](Mapy-i-waypointy#waypointy)).
 
 Przezroczystość tła, rozmiar (do 1,5×) i położenie czatu zmienisz w kategorii **Interfejs gry** i w edytorze HUD.

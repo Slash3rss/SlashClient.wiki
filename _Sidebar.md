@@ -3,6 +3,7 @@
 **Start**
 - [Instalacja](Instalacja-i-pierwsze-uruchomienie)
 - [Launcher](Launcher)
+- [Słabszy komputer i Raspberry Pi](Słabszy-komputer-i-Raspberry-Pi)
 
 **W grze**
 - [Mod SlashClient (HUD)](Mod-SlashClient)
@@ -10,8 +11,8 @@
 - [Czat w grze](Czat-w-grze)
 
 **SkyUp.pl**
-- [Zadania, SkyCase i inne](SkyUp)
-- [Mapa dungeonu](Mapa-dungeonu)
+- [Zadania, ryby, SkyCase i inne](SkyUp)
+- [Dungeon: mapa i moduły](Mapa-dungeonu)
 
 **Społeczność**
 - [Znajomi i czat](Znajomi-i-czat)
@@ -23,4 +24,6 @@
 - [Zgłaszanie błędów i logi](Zgłaszanie-błędów-i-logi)
 - [FAQ](FAQ)
 
-[Pobierz SlashClient](https://client.slash3rss.dev)
+[Pobierz SlashClient](https://slashclient.pl)
+
+[Discord](https://dc.slashclient.pl)

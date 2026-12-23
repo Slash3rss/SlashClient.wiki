@@ -4,7 +4,17 @@ Mod SlashClient ma minimapę, mapę świata na cały ekran i waypointy (punkty n
 
 Szukasz mapy dungeonu na SkyUp.pl? Zobacz [Mapa dungeonu](Mapa-dungeonu).
 
+- [Minimapa](#minimapa)
+- [Jaskinie, biomy i siatka](#jaskinie-biomy-i-siatka)
+- [Gracze, moby i znajomi na mapach](#gracze-moby-i-znajomi-na-mapach)
+- [Mapa świata](#mapa-świata)
+- [Waypointy](#waypointy)
+- [Nakładka poziomu światła](#nakładka-poziomu-światła)
+- [Klawisze](#klawisze)
+
 ## Minimapa
+
+![Minimapa](images/hud-minimapa.webp)
 
 Moduł **Minimapa** pokazuje teren wokół Ciebie i Twoje punkty. Działa też w Netherze i Endzie.
 
@@ -15,6 +25,19 @@ Moduł **Minimapa** pokazuje teren wokół Ciebie i Twoje punkty. Działa też w
 - **Punkty na mapie** – Twoje waypointy.
 
 Położenie zmienisz w edytorze HUD, tak jak każdy moduł.
+
+## Jaskinie, biomy i siatka
+
+Te opcje działają na minimapie i mapie świata:
+
+- **Jaskinie** – pod ziemią mapa pokazuje korytarze na Twojej wysokości zamiast powierzchni. Ustawisz też **Zawsze** albo **Wyłączone**.
+- **Cieniowanie** – rzeźba terenu albo wygląd jak na mapie w grze.
+- **Ciemniej w nocy**.
+- **Ślad przejścia** – kropki tam, gdzie szedłeś. Znikają po czasie z opcji **Długość śladu** (1–30 minut, domyślnie 5).
+
+Na mapie świata przyciskami u góry włączysz też **Siatkę** chunków i regionów oraz **Biomy** – kolory biomów z nazwą pod kursorem.
+
+![Mapa świata z siatką i biomami](images/hud-mapa-biomy.webp)
 
 ## Gracze, moby i znajomi na mapach
 
@@ -29,12 +52,15 @@ Każdy rodzaj wyłączysz w ustawieniach (**Gracze na mapach**, **Wrogie moby na
 
 ## Mapa świata
 
-Naciśnij **M**, żeby otworzyć **mapę świata** na cały ekran. Mapa pokazuje teren, który już widziałeś.
+Naciśnij **M**, żeby otworzyć **mapę świata** na cały ekran. Mapa pokazuje teren, który już widziałeś – także z poprzednich wejść na ten serwer lub świat (opcja **Zapamiętuj mapę na dysku**, domyślnie włączona).
+
+![Mapa świata](images/hud-mapa-swiata.webp)
 
 - **Przeciągnij** – przesuwasz mapę.
 - **Kółko myszy** – przybliżasz.
 - **Prawy przycisk** – dodaje nowy punkt.
 - **Kliknięcie na punkt** – edycja.
+- **Ctrl + kliknięcie** – teleport w to miejsce. Działa tylko tam, gdzie możesz używać `/tp`.
 - **Spacja** albo **Do mnie** – wraca do Twojej pozycji.
 - **M** albo **Esc** – zamyka.
 

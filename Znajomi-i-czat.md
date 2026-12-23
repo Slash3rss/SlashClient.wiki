@@ -4,12 +4,30 @@ W SlashClient możesz dodawać znajomych, widzieć, w co grają, pisać do nich 
 
 Czaty grupowe, klany i społeczności opisuje strona [Klany i społeczności](Klany-i-społeczności).
 
+![Zakładka Znajomi](images/launcher-znajomi.webp)
+
+- [Konto SlashClient](#konto-slashclient)
+- [Dodawanie znajomych](#dodawanie-znajomych)
+- [Status i prywatność](#status-i-prywatność)
+- [Wiadomości](#wiadomości)
+- [Znajomi w grze](#znajomi-w-grze)
+- [Zaproszenia do gry](#zaproszenia-do-gry)
+- [Światy LAN dla znajomych](#światy-lan-dla-znajomych)
+- [Streamy](#streamy)
+- [Popularne wśród znajomych](#popularne-wśród-znajomych)
+- [Aplikacja na telefon](#aplikacja-na-telefon)
+- [Avatar](#avatar)
+
 ## Konto SlashClient
 
 - **Zakłada się samo.** Dodajesz konto Microsoft w zakładce **Konta** i od razu jesteś zalogowany w **Znajomych**.
+- **Bez konta Minecraft też można.** W zakładce **Znajomi** albo na [stronie konta](https://slashclient.pl/konto) załóż konto przez Discord, Microsoft, Google albo GitHub i wybierz nick. Konto Minecraft podepniesz później.
 - **Kilka kont Minecraft na jednym koncie SlashClient.** Każde dodane konto Microsoft podpina się samo. Przełączanie kont, także w grze, nie zmienia znajomych ani wiadomości.
 - **Bezpiecznie.** Konto potwierdza Mojang, tak samo jak serwery Minecrafta sprawdzają graczy. Twój token Minecrafta nie trafia na serwer SlashClient.
 - **Discord, Microsoft, Google i GitHub** – możesz je podpiąć w zakładce **Znajomi** (zębatka **Konto i profil**). Potem logujesz się nimi do tego samego konta, np. na stronie, w aplikacji na telefon albo gdy grasz kontem offline.
+
+- **Zmiana nicku** – w **Konto i profil** i na stronie konta, domyślnie raz na 30 dni. Stary link do profilu dalej działa, dopóki ktoś inny nie weźmie tego nicku.
+- **Przenoszenie logowania** – gdy podpinasz Discorda, Microsoft, Google albo GitHuba, który ma już inne Twoje konto SlashClient, launcher zaproponuje przeniesienie logowania na to konto. Przeczytaj, co stanie się z tamtym kontem: jeśli to było jego jedyne logowanie, zostanie usunięte, a jego dane nie przejdą.
 
 Konto SlashClient nie zmienia kont Minecraft, którymi grasz.
 
@@ -25,16 +43,22 @@ Zaproszenia przyjmiesz też w grze: w oknie znajomych (**O**) nad listą jest se
 
 Znajomy musi mieć konto SlashClient (wystarczy, że raz zalogował się w launcherze). Pisać można tylko do znajomych.
 
+**Prawy przycisk myszy** na znajomym otwiera menu: dołącz, zaproś do gry, profil, multimedia, osiągnięcia, kopiuj nick, wycisz, usuń albo zablokuj. Podobne menu mają grupy, klan i społeczności.
+
+**Blokowanie** – zaproszenie odrzucisz też przyciskiem **Zablokuj**. Ten gracz nie zaprosi Cię znowu do znajomych, klanu ani społeczności. Odblokujesz go na liście **Zablokowani**.
+
+**Poleć SlashClient** – za zaproszonych graczy są Iskry i peleryny, zobacz [Poleć SlashClient](Osiągnięcia-i-Iskry#poleć-slashclient).
+
 ## Status i prywatność
 
 Status zmieniasz kliknięciem kropki przy swoim awatarze w zakładce Znajomi:
 
 - **Dostępny**
 - **Zaraz wracam**
-- **Nie przeszkadzać**
+- **Nie przeszkadzać** – wycisza powiadomienia od znajomych i społeczności
 - **Niewidoczny** – znajomi widzą Cię jako offline.
 
-Znajomi widzą, czy jesteś w launcherze, w menu gry, w trybie jednoosobowym czy na serwerze (na SkyUp.pl także sektor). Nazwę serwera widzą tylko wtedy, gdy zaznaczysz **Pokazuj znajomym, na jakim serwerze gram** (w launcherze albo na stronie, w [Twoim koncie](https://client.slash3rss.dev/konto)).
+Znajomi widzą, czy jesteś w launcherze, w menu gry, w trybie jednoosobowym czy na serwerze (na SkyUp.pl także sektor). Nazwę serwera widzą tylko wtedy, gdy zaznaczysz **Pokazuj znajomym, na jakim serwerze gram** (w launcherze albo na stronie, w [Twoim koncie](https://slashclient.pl/konto)).
 
 Pozostałe opcje konta – prywatność profilu, podpięte konta, streamy, szyfrowanie czatu – są pod zębatką **Konto i profil**.
 
@@ -48,6 +72,7 @@ Pozostałe opcje konta – prywatność profilu, podpięte konta, streamy, szyfr
 - **Szyfrowanie od nadawcy do odbiorcy** – serwer SlashClient przechowuje tylko szyfrogram i nie może przeczytać wiadomości. Zaszyfrowane wiadomości mają małą kłódkę.
 - **Obrazy** – wyślij zrzut ekranu prosto z gry albo z launchera, albo wklej obrazek ze schowka (**Ctrl+V**; najpierw podgląd). Obrazy są zaszyfrowane jak wiadomości.
 - **Edycja** wiadomości przez 15 minut od wysłania i **usuwanie** w każdej chwili („Wiadomość usunięta”). W launcherze przycisk **…** przy wiadomości, w grze prawy klik.
+- **GIF-y i naklejki** – przycisk **GIF** przy polu wiadomości (gdy jest dostępny).
 - **Multimedia** – zakładka w każdym czacie: wszystkie zdjęcia rozmowy w jednym miejscu, podgląd, **Pokaż w czacie**, usuwanie pojedynczo i kilku naraz oraz lista linków.
 - Przy zbyt szybkim pisaniu pojawia się „Zwolnij trochę”.
 - Kliknięcie **powiadomienia** o wiadomości, zaproszeniu albo prośbie o znajomość otwiera launcher na czacie z tą osobą.
@@ -82,7 +107,7 @@ Zaproszenia wygasają (domyślnie po 30 minutach) – potem karta pokazuje „Za
 
 Gdy znajomy gra na serwerze i pokazuje jego nazwę, przy nim na liście też jest przycisk **Dołącz**.
 
-**Drużyna** – w grze zaprosisz kilku znajomych naraz (do 8 osób) na serwer, na którym jesteś, i zobaczysz, kto dołączył.
+**Drużyna** – w grze zaprosisz naraz do 7 znajomych na serwer, na którym jesteś, i zobaczysz, kto dołączył.
 
 ## Światy LAN dla znajomych
 
@@ -90,7 +115,7 @@ Grasz w singleplayerze i chcesz zaprosić znajomych? Otwórz świat w LAN (**Esc
 
 ## Streamy
 
-Połącz kanał **Twitch** lub **Kick** (**Konto i profil** albo strona konta). Gdy streamujesz Minecrafta:
+Połącz kanał **Twitch** lub **Kick** (**Konto i profil** albo strona konta) i potwierdź na stronie, że łączysz go ze swoim kontem. Gdy streamujesz Minecrafta:
 
 - znajomi widzą znaczek **LIVE**, tytuł transmisji i przycisk **Oglądaj**, a przy starcie dostają powiadomienie,
 - w grze nad Twoim nickiem pojawia się **„● NA ŻYWO”** (Twitch fioletowe, Kick zielone) – można to wyłączyć w ustawieniach moda,
@@ -104,7 +129,7 @@ W Modach i na liście Serwerów w launcherze widać, czego używają i gdzie gra
 
 ## Aplikacja na telefon
 
-Pod adresem <https://client.slash3rss.dev/app> jest **aplikacja SlashClient na telefon**. Instalujesz ją z przeglądarki na ekran główny (Android i iPhone), bez sklepu.
+Pod adresem <https://slashclient.pl/app> jest **aplikacja SlashClient na telefon**. Instalujesz ją z przeglądarki na ekran główny (Android i iPhone), bez sklepu.
 
 - Logujesz się tym samym kontem SlashClient co w launcherze.
 - Masz w niej znajomych ze statusami, zaproszenia, czat (szyfrowany tak samo jak w launcherze), czaty grupowe i klan, kanały społeczności oraz osiągnięcia z Iskrami.
@@ -112,6 +137,6 @@ Pod adresem <https://client.slash3rss.dev/app> jest **aplikacja SlashClient na t
 
 ## Avatar
 
-Domyślny avatar to twarz ze skina Minecrafta (z warstwą kapelusza). Na stronie, w [Twoim koncie](https://client.slash3rss.dev/konto), wybierzesz, z którego konta Minecraft ma być twarz, albo obrazek z Discorda, Google lub GitHuba.
+Domyślny avatar to twarz ze skina Minecrafta (z warstwą kapelusza). Na stronie, w [Twoim koncie](https://slashclient.pl/konto), wybierzesz, z którego konta Minecraft ma być twarz, albo obrazek z Discorda, Google lub GitHuba.
 
 Dalej: [Klany i społeczności](Klany-i-społeczności) · [Kosmetyki i rangi](Kosmetyki-i-rangi)
